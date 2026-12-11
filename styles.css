@@ -1,0 +1,356 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #24282b;
+  background-color: #f4f4f4;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Contenedor general */
+.contenedor {
+  width: 1080px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+@media (max-width: 1199px) {
+  .contenedor {
+    width: 90%;
+  }
+}
+
+/* Encabezado */
+header {
+  height: 100px;
+  background-color: #24282b;
+  border-bottom: 5px solid #1293d4;
+}
+
+header .contenedor {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #1293d4;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+nav a {
+  font-size: 16px;
+  font-weight: normal;
+  color: #ffffff;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+nav li.actual a {
+  color: #1293d4;
+  font-weight: bold;
+}
+
+/* Portada (Inicio) */
+.portada {
+  position: relative;
+  height: 400px;
+  background-image: url("../images/cabecera.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+}
+
+.portada::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(36, 40, 43, 0.45);
+}
+
+.portada .contenedor {
+  position: relative;
+  z-index: 1;
+}
+
+.portada h2 {
+  font-size: 55px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.portada p {
+  font-size: 20px;
+  font-weight: normal;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+/* Boletín */
+.boletin {
+  background-color: #24282b;
+  padding: 25px 0;
+  color: #ffffff;
+}
+
+.boletin .contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.boletin h3 {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.boletin form {
+  display: flex;
+  align-items: center;
+}
+
+.boletin input[type="email"] {
+  width: 260px;
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #cccccc;
+  background-color: #ffffff;
+  color: #24282b;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.boletin input[type="email"]::placeholder {
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.boton {
+  height: 38px;
+  padding: 0 20px;
+  margin-left: 6px;
+  border: none;
+  background-color: #e8491d;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: normal;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Tres columnas (Inicio) */
+.cajas {
+  padding: 30px 0 45px;
+}
+
+.cajas .contenedor {
+  display: flex;
+  gap: 40px;
+}
+
+.caja {
+  flex: 1;
+  text-align: center;
+}
+
+.caja img {
+  width: 90px;
+  margin: 0 auto 20px;
+}
+
+.caja h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.caja p {
+  font-size: 16px;
+  font-weight: normal;
+}
+
+/* Distribución páginas internas */
+.principal {
+  padding: 20px 0 30px;
+}
+
+.principal .contenedor {
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+.columna-principal {
+  flex: 1;
+  min-width: 0;
+}
+
+.columna-principal > h2 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.barra-lateral {
+  width: 320px;
+  flex-shrink: 0;
+}
+
+/* Paneles oscuros */
+.panel-oscuro {
+  background-color: #35424a;
+  color: #ffffff;
+}
+
+.panel-lateral {
+  padding: 30px 15px;
+}
+
+.panel-lateral h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.panel-lateral p {
+  font-size: 16px;
+  font-weight: normal;
+}
+
+/* Página Nosotros */
+.intro-nosotros {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.panel-destacado {
+  padding: 15px;
+  font-size: 16px;
+}
+
+.imagen-nosotros {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* Página Servicios */
+.tarjeta-servicio {
+  background-color: #e6e6e6;
+  border: 1px solid #cccccc;
+  padding: 30px 20px;
+  margin-bottom: 6px;
+}
+
+.tarjeta-servicio:last-child {
+  margin-bottom: 0;
+}
+
+.tarjeta-servicio h3 {
+  font-size: 18px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.tarjeta-servicio p {
+  font-size: 16px;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+.tarjeta-servicio .precio {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 0;
+}
+
+/* Página Contacto */
+.formulario-contacto .campo {
+  margin-bottom: 12px;
+}
+
+.formulario-contacto label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 16px;
+}
+
+.formulario-contacto input[type="text"],
+.formulario-contacto input[type="email"],
+.formulario-contacto input[type="tel"],
+.formulario-contacto textarea {
+  width: 100%;
+  height: 40px;
+  padding: 10px;
+  border: 1px solid #999999;
+  background-color: #ffffff;
+  color: #24282b;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+.formulario-contacto input::placeholder,
+.formulario-contacto textarea::placeholder {
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.formulario-contacto textarea {
+  height: 130px;
+  resize: vertical;
+}
+
+.boton-enviar {
+  width: 100%;
+  height: 40px;
+  border: none;
+  background-color: #e8491d;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: normal;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.mapa-contacto {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* Pie de página */
+footer {
+  background-color: #1293d4;
+  color: #ffffff;
+  text-align: center;
+  padding: 32px 0;
+  font-size: 15px;
+  font-weight: normal;
+}
